@@ -1,7 +1,7 @@
 {
   "TAP Miles&Go": {
     "promo_hash": "591adfe4624ac29d",
-    "last_checked": "2026-11-29T15:05:10.856301+00:00",
+    "last_checked": "2026-11-29T23:42:52.518884+00:00",
     "promotions": [
       "Fares Promotions and Campaigns Flight and train Ponte A\u00e9rea",
       "Club TAP Miles&Go Promotions and Offers Help center Frequently asked questions",
@@ -17,15 +17,13 @@
   },
   "Iberia Plus": {
     "promo_hash": "4f53cda18c2baa0c",
-    "last_checked": "2026-11-29T15:05:14.826751+00:00",
+    "last_checked": "2026-11-29T23:42:56.529535+00:00",
     "promotions": []
   },
   "British Airways Executive Club": {
-    "promo_hash": "3d015e8dccd2576d",
-    "last_checked": "2026-11-29T15:05:46.290576+00:00",
-    "promotions": [
-      "Use a voucher Apply a voucher or promotional code Manage booking View and modify your trip details"
-    ]
+    "promo_hash": "4f53cda18c2baa0c",
+    "last_checked": "2026-11-29T23:42:57.445505+00:00",
+    "promotions": []
   },
   "Lufthansa Miles & More": {
     "promo_hash": "4f53cda18c2baa0c",
@@ -34,7 +32,17 @@
   },
   "Aer Lingus AerClub": {
     "promo_hash": "4f53cda18c2baa0c",
-    "last_checked": "2026-11-29T15:07:31.646862+00:00",
+    "last_checked": "2026-11-29T23:44:03.726054+00:00",
+    "promotions": []
+  },
+  "Air France/KLM Flying Blue": {
+    "promo_hash": "4f53cda18c2baa0c",
+    "last_checked": "2026-11-29T23:42:58.326087+00:00",
+    "promotions": []
+  },
+  "Turkish Airlines Miles&Smiles": {
+    "promo_hash": "4f53cda18c2baa0c",
+    "last_checked": "2026-11-29T23:42:59.853601+00:00",
     "promotions": []
   }
 }
